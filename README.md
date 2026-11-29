@@ -18,6 +18,6 @@ we designed the logo and wrote the script. then made the logo animation. drew th
 Team leader: Alshimaa Marei
   
 Instructor: Mohamed Mansour
-  
+
 Project Files:
 - https://drive.google.com/drive/folders/1nQGnS8_Tkr9mialvMSY4cZIvlkDVXfpN?usp=sharing
